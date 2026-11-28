@@ -24,10 +24,6 @@
  | learning and analytics. The goal: go abroad and become a researcher,        |
  | working on the cool stuff.                                                  |
  |                                                                             |
- | Portuguese (native), English (fluent), Spanish and French (intermediate);   |
- | aiming for Mandarin and Arabic next.                                        |
- | -@DaviAlcanfor                                                              |
- |                                                                             |
  '-----------------------------------------------------------------------------'
 ```
 
