@@ -63,16 +63,7 @@
   ><img src="./assets/icons/backend-linux.svg" alt="Linux" title="Linux" width="60" height="60">
 </p>
 
-<p><img src="./assets/headings/db.svg" alt="04 Databases" width="240" height="51"></p>
-
-<p>
-  <img src="./assets/icons/db-postgres.svg" alt="PostgreSQL" title="PostgreSQL" width="60" height="60"
-  ><img src="./assets/icons/db-mongodb.svg" alt="MongoDB" title="MongoDB" width="60" height="60"
-  ><img src="./assets/icons/db-redis.svg" alt="Redis" title="Redis" width="60" height="60"
-  ><img src="./assets/icons/db-databricks.svg" alt="Databricks" title="Databricks" width="60" height="60">
-</p>
-
-<p><img src="./assets/headings/social.svg" alt="05 Find me" width="189" height="51"></p>
+<p><img src="./assets/headings/social.svg" alt="04 Find me" width="189" height="51"></p>
 
 <p>
   <a href="https://alcanfor.vercel.app/"><img src="./assets/icons/social-website.svg" alt="Website" title="Website" width="60" height="60"></a
