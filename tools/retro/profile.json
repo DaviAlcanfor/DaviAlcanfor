@@ -9,15 +9,13 @@
   "paragraphs": [
    [
     "Fullstack developer from São Paulo, focused on data. Analyst at PicPay.",
-    "I build backends, data pipelines and AI agents, and know my way around",
-    "ML, deep learning and analytics."
+    "I build backends, data pipelines and AI agents, and work with ML, deep",
+    "learning and analytics. The goal: go abroad and become a researcher,",
+    "working on the cool stuff."
    ],
    [
-    "The goal: go abroad and become a researcher, working on the cool stuff."
-   ],
-   [
-    "Portuguese (native), English (fluent), Spanish and French (intermediate)",
-    "and a little Mandarin."
+    "Portuguese (native), English (fluent), Spanish and French (intermediate);",
+    "aiming for Mandarin and Arabic next."
    ]
   ],
   "signature": "-@DaviAlcanfor"
@@ -486,6 +484,22 @@
    "id": "linkedin",
    "label": "LinkedIn",
    "url": "https://www.linkedin.com/in/davi-alcanfor/"
+  },
+  {
+   "id": "geoguessr",
+   "label": "GeoGuessr",
+   "url": "https://www.geoguessr.com/user/66a9756636260f16612b0aef",
+   "glyph": [
+    "..######..",
+    ".########.",
+    "####oo####",
+    "###oooo###",
+    "####oo####",
+    ".########.",
+    "..######..",
+    "...####...",
+    "....##...."
+   ]
   }
  ]
 }

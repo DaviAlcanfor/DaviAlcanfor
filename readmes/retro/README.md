@@ -20,13 +20,12 @@
  |-----------------------------------------------------------------------------|
  |                                                                             |
  | Fullstack developer from São Paulo, focused on data. Analyst at PicPay.     |
- | I build backends, data pipelines and AI agents, and know my way around      |
- | ML, deep learning and analytics.                                            |
+ | I build backends, data pipelines and AI agents, and work with ML, deep      |
+ | learning and analytics. The goal: go abroad and become a researcher,        |
+ | working on the cool stuff.                                                  |
  |                                                                             |
- | The goal: go abroad and become a researcher, working on the cool stuff.     |
- |                                                                             |
- | Portuguese (native), English (fluent), Spanish and French (intermediate)    |
- | and a little Mandarin.                                                      |
+ | Portuguese (native), English (fluent), Spanish and French (intermediate);   |
+ | aiming for Mandarin and Arabic next.                                        |
  | -@DaviAlcanfor                                                              |
  |                                                                             |
  '-----------------------------------------------------------------------------'
@@ -89,5 +88,6 @@
 <p>
   <a href="https://alcanfor.vercel.app/"><img src="./assets/icons/social-website.svg" alt="Website" title="Website" width="60" height="60"></a
   ><a href="https://medium.com/@alcanfordavi"><img src="./assets/icons/social-medium.svg" alt="Medium" title="Medium" width="60" height="60"></a
-  ><a href="https://www.linkedin.com/in/davi-alcanfor/"><img src="./assets/icons/social-linkedin.svg" alt="LinkedIn" title="LinkedIn" width="60" height="60"></a>
+  ><a href="https://www.linkedin.com/in/davi-alcanfor/"><img src="./assets/icons/social-linkedin.svg" alt="LinkedIn" title="LinkedIn" width="60" height="60"></a
+  ><a href="https://www.geoguessr.com/user/66a9756636260f16612b0aef"><img src="./assets/icons/social-geoguessr.svg" alt="GeoGuessr" title="GeoGuessr" width="60" height="60"></a>
 </p>
