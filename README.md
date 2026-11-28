@@ -39,31 +39,7 @@
   ><img src="./assets/icons/lang-java.svg" alt="Java" title="Java" width="60" height="60">
 </p>
 
-<p><img src="./assets/headings/ml.svg" alt="02 Ml / data" width="222" height="51"></p>
-
-<p>
-  <img src="./assets/icons/ml-pytorch.svg" alt="PyTorch" title="PyTorch" width="60" height="60"
-  ><img src="./assets/icons/ml-tensorflow.svg" alt="TensorFlow" title="TensorFlow" width="60" height="60"
-  ><img src="./assets/icons/ml-numpy.svg" alt="NumPy" title="NumPy" width="60" height="60"
-  ><img src="./assets/icons/ml-pandas.svg" alt="pandas" title="pandas" width="60" height="60"
-  ><img src="./assets/icons/ml-sklearn.svg" alt="scikit-learn" title="scikit-learn" width="60" height="60"
-  ><img src="./assets/icons/ml-trees.svg" alt="LightGBM / XGBoost" title="LightGBM / XGBoost" width="60" height="60"
-  ><img src="./assets/icons/ml-dataviz.svg" alt="Matplotlib / Plotly" title="Matplotlib / Plotly" width="60" height="60"
-  ><img src="./assets/icons/ml-jupyter.svg" alt="Jupyter" title="Jupyter" width="60" height="60">
-</p>
-
-<p><img src="./assets/headings/backend.svg" alt="03 Backend / infra" width="324" height="51"></p>
-
-<p>
-  <img src="./assets/icons/backend-fastapi.svg" alt="FastAPI" title="FastAPI" width="60" height="60"
-  ><img src="./assets/icons/backend-springboot.svg" alt="Spring Boot" title="Spring Boot" width="60" height="60"
-  ><img src="./assets/icons/backend-langgraph.svg" alt="LangGraph" title="LangGraph" width="60" height="60"
-  ><img src="./assets/icons/backend-docker.svg" alt="Docker" title="Docker" width="60" height="60"
-  ><img src="./assets/icons/backend-git.svg" alt="Git" title="Git" width="60" height="60"
-  ><img src="./assets/icons/backend-linux.svg" alt="Linux" title="Linux" width="60" height="60">
-</p>
-
-<p><img src="./assets/headings/social.svg" alt="04 Find me" width="189" height="51"></p>
+<p><img src="./assets/headings/social.svg" alt="02 Find me" width="189" height="51"></p>
 
 <p>
   <a href="https://alcanfor.vercel.app/"><img src="./assets/icons/social-website.svg" alt="Website" title="Website" width="60" height="60"></a
