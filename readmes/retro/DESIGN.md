@@ -12,7 +12,6 @@ components:
   heading:  { file: "assets/headings/*.svg", font: "5x7 pixel, A-Z 0-9" }
   project:  { file: "assets/projects/*.svg", kind: "linked card, glyph + name + tagline" }
   icon:     { file: "assets/icons/<group>-<id>.svg", size: "60x60", glyph: "max 14x14" }
-  footer:   { kind: "Python REPL training log" }
 ---
 
 # Design system: retro
@@ -33,9 +32,8 @@ python tools/retro/preview.py readmes/retro   # optional, needs Playwright; writ
 1. Header: `Davi` in figlet `roman` with a 3-4-2 neural net drawn in braille to its right.
    Regenerate the net with `python tools/retro/gen_art.py --layers 3 4 2 --cols 30 --rows 15 --radius 4`.
 2. `~/about.txt` window: bio, max 75 chars per line.
-3. Numbered pixel headings: Projects, Languages, ML / Data, Tools, Find me.
+3. Numbered pixel headings: Projects, Languages, ML / Data, Backend / Infra, Databases, Find me.
 4. Project cards link to the repos. Icon groups are not links; socials are.
-5. Footer: a `model.fit(...)` REPL with a cursor.
 
 ## Icons
 

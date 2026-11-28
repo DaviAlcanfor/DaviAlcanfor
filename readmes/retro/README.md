@@ -19,11 +19,14 @@
  | (x) (-) (+)                     ~/about.txt                                 |
  |-----------------------------------------------------------------------------|
  |                                                                             |
- | Data scientist and software engineer from São Paulo, analyst at PicPay.     |
- | Mostly ML, deep learning and analytics: forecasting, modeling and the       |
- | full stack that takes a model from a notebook to a real product.            |
+ | Fullstack developer from São Paulo, focused on data. Analyst at PicPay.     |
+ | I build backends, data pipelines and AI agents, and know my way around      |
+ | ML, deep learning and analytics.                                            |
  |                                                                             |
- | Python by default. Rust and C when I want to see how things work inside.    |
+ | The goal: go abroad and become a researcher, working on the cool stuff.     |
+ |                                                                             |
+ | Portuguese (native), English (fluent), Spanish and French (intermediate)    |
+ | and a little Mandarin.                                                      |
  | -@DaviAlcanfor                                                              |
  |                                                                             |
  '-----------------------------------------------------------------------------'
@@ -31,11 +34,11 @@
 
 <p><img src="./assets/headings/projects.svg" alt="01 Projects" width="222" height="51"></p>
 
-<p><a href="https://github.com/DaviAlcanfor/geovision"><img src="./assets/projects/geovision.svg" alt="geovision: work in progress" title="geovision: work in progress" width="528" height="72"></a></p>
+<p><a href="https://github.com/Frigus-Interdisciplinar/frigus-ai"><img src="./assets/projects/frigus-ai.svg" alt="frigus-ai: recipe agent, FastAPI + LangGraph" title="frigus-ai: recipe agent, FastAPI + LangGraph" width="642" height="72"></a></p>
 
-<p><a href="https://github.com/DaviAlcanfor/my-own-gpt"><img src="./assets/projects/my-own-gpt.svg" alt="my-own-gpt: a GPT from scratch in NumPy" title="my-own-gpt: a GPT from scratch in NumPy" width="528" height="72"></a></p>
+<p><a href="https://github.com/DaviAlcanfor/champions-prediction-vlrdevapi"><img src="./assets/projects/champions-prediction.svg" alt="champions-prediction: predicting the VALORANT Champions" title="champions-prediction: predicting the VALORANT Champions" width="642" height="72"></a></p>
 
-<p><a href="https://github.com/DaviAlcanfor/MIT-6.S191-2026"><img src="./assets/projects/mit-6s191.svg" alt="MIT 6.S191: deep learning, PyTorch + TF" title="MIT 6.S191: deep learning, PyTorch + TF" width="528" height="72"></a></p>
+<p><a href="https://github.com/DaviAlcanfor/anubis"><img src="./assets/projects/anubis.svg" alt="anubis: async TCP port scanner in Rust" title="anubis: async TCP port scanner in Rust" width="642" height="72"></a></p>
 
 <p><img src="./assets/headings/lang.svg" alt="02 Languages" width="240" height="51"></p>
 
@@ -61,27 +64,30 @@
   ><img src="./assets/icons/ml-jupyter.svg" alt="Jupyter" title="Jupyter" width="60" height="60">
 </p>
 
-<p><img src="./assets/headings/tools.svg" alt="04 Tools" width="168" height="51"></p>
+<p><img src="./assets/headings/backend.svg" alt="04 Backend / infra" width="324" height="51"></p>
 
 <p>
-  <img src="./assets/icons/tools-databricks.svg" alt="Databricks" title="Databricks" width="60" height="60"
-  ><img src="./assets/icons/tools-docker.svg" alt="Docker" title="Docker" width="60" height="60"
-  ><img src="./assets/icons/tools-git.svg" alt="Git" title="Git" width="60" height="60"
-  ><img src="./assets/icons/tools-fastapi.svg" alt="FastAPI" title="FastAPI" width="60" height="60"
-  ><img src="./assets/icons/tools-linux.svg" alt="Linux" title="Linux" width="60" height="60">
+  <img src="./assets/icons/backend-fastapi.svg" alt="FastAPI" title="FastAPI" width="60" height="60"
+  ><img src="./assets/icons/backend-springboot.svg" alt="Spring Boot" title="Spring Boot" width="60" height="60"
+  ><img src="./assets/icons/backend-langgraph.svg" alt="LangGraph" title="LangGraph" width="60" height="60"
+  ><img src="./assets/icons/backend-docker.svg" alt="Docker" title="Docker" width="60" height="60"
+  ><img src="./assets/icons/backend-git.svg" alt="Git" title="Git" width="60" height="60"
+  ><img src="./assets/icons/backend-linux.svg" alt="Linux" title="Linux" width="60" height="60">
 </p>
 
-<p><img src="./assets/headings/social.svg" alt="05 Find me" width="189" height="51"></p>
+<p><img src="./assets/headings/db.svg" alt="05 Databases" width="240" height="51"></p>
+
+<p>
+  <img src="./assets/icons/db-postgres.svg" alt="PostgreSQL" title="PostgreSQL" width="60" height="60"
+  ><img src="./assets/icons/db-mongodb.svg" alt="MongoDB" title="MongoDB" width="60" height="60"
+  ><img src="./assets/icons/db-redis.svg" alt="Redis" title="Redis" width="60" height="60"
+  ><img src="./assets/icons/db-databricks.svg" alt="Databricks" title="Databricks" width="60" height="60">
+</p>
+
+<p><img src="./assets/headings/social.svg" alt="06 Find me" width="189" height="51"></p>
 
 <p>
   <a href="https://alcanfor.vercel.app/"><img src="./assets/icons/social-website.svg" alt="Website" title="Website" width="60" height="60"></a
   ><a href="https://medium.com/@alcanfordavi"><img src="./assets/icons/social-medium.svg" alt="Medium" title="Medium" width="60" height="60"></a
   ><a href="https://www.linkedin.com/in/davi-alcanfor/"><img src="./assets/icons/social-linkedin.svg" alt="LinkedIn" title="LinkedIn" width="60" height="60"></a>
 </p>
-
-```text
- >>> model.fit(X_train, y_train, epochs=np.inf)
- Epoch 2026/inf
- [==============================] - loss: 0.0421 - val_loss: 0.0437
- >>> ▌
-```
