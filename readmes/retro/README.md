@@ -31,15 +31,7 @@
  '-----------------------------------------------------------------------------'
 ```
 
-<p><img src="./assets/headings/projects.svg" alt="01 Projects" width="222" height="51"></p>
-
-<p><a href="https://github.com/Frigus-Interdisciplinar/frigus-ai"><img src="./assets/projects/frigus-ai.svg" alt="frigus-ai: recipe agent, FastAPI + LangGraph" title="frigus-ai: recipe agent, FastAPI + LangGraph" width="642" height="72"></a></p>
-
-<p><a href="https://github.com/DaviAlcanfor/champions-prediction-vlrdevapi"><img src="./assets/projects/champions-prediction.svg" alt="champions-prediction: predicting the VALORANT Champions" title="champions-prediction: predicting the VALORANT Champions" width="642" height="72"></a></p>
-
-<p><a href="https://github.com/DaviAlcanfor/anubis"><img src="./assets/projects/anubis.svg" alt="anubis: async TCP port scanner in Rust" title="anubis: async TCP port scanner in Rust" width="642" height="72"></a></p>
-
-<p><img src="./assets/headings/lang.svg" alt="02 Languages" width="240" height="51"></p>
+<p><img src="./assets/headings/lang.svg" alt="01 Languages" width="240" height="51"></p>
 
 <p>
   <img src="./assets/icons/lang-python.svg" alt="Python" title="Python" width="60" height="60"
@@ -50,7 +42,7 @@
   ><img src="./assets/icons/lang-java.svg" alt="Java" title="Java" width="60" height="60">
 </p>
 
-<p><img src="./assets/headings/ml.svg" alt="03 Ml / data" width="222" height="51"></p>
+<p><img src="./assets/headings/ml.svg" alt="02 Ml / data" width="222" height="51"></p>
 
 <p>
   <img src="./assets/icons/ml-pytorch.svg" alt="PyTorch" title="PyTorch" width="60" height="60"
@@ -63,7 +55,7 @@
   ><img src="./assets/icons/ml-jupyter.svg" alt="Jupyter" title="Jupyter" width="60" height="60">
 </p>
 
-<p><img src="./assets/headings/backend.svg" alt="04 Backend / infra" width="324" height="51"></p>
+<p><img src="./assets/headings/backend.svg" alt="03 Backend / infra" width="324" height="51"></p>
 
 <p>
   <img src="./assets/icons/backend-fastapi.svg" alt="FastAPI" title="FastAPI" width="60" height="60"
@@ -74,7 +66,7 @@
   ><img src="./assets/icons/backend-linux.svg" alt="Linux" title="Linux" width="60" height="60">
 </p>
 
-<p><img src="./assets/headings/db.svg" alt="05 Databases" width="240" height="51"></p>
+<p><img src="./assets/headings/db.svg" alt="04 Databases" width="240" height="51"></p>
 
 <p>
   <img src="./assets/icons/db-postgres.svg" alt="PostgreSQL" title="PostgreSQL" width="60" height="60"
@@ -83,7 +75,7 @@
   ><img src="./assets/icons/db-databricks.svg" alt="Databricks" title="Databricks" width="60" height="60">
 </p>
 
-<p><img src="./assets/headings/social.svg" alt="06 Find me" width="189" height="51"></p>
+<p><img src="./assets/headings/social.svg" alt="05 Find me" width="189" height="51"></p>
 
 <p>
   <a href="https://alcanfor.vercel.app/"><img src="./assets/icons/social-website.svg" alt="Website" title="Website" width="60" height="60"></a
